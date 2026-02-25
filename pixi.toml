@@ -5,21 +5,27 @@ description = "ServiceX testing environment"
 channels = ["conda-forge"]
 platforms = ["osx-arm64", "osx-64", "linux-64"]
 
+
+
+[pypi-dependencies]
+servicex = { git = "https://github.com/ssl-hep/ServiceX_frontend.git", branch = "703-client-takes-a-long-time-to-send-large-requests" }
+servicex-analysis-utils = ">=1.2.2,<2"
+
 [dependencies]
 python = ">=3.9,<3.12"
 
-servicex = "*"
-servicex-analysis-utils = "*"
+#servicex-analysis-utils = "*"
 
 jupyterlab = "*"
 notebook = "*"
 ipywidgets = "*"
 
-# common analysis helpers (recommended)
 numpy = "*"
 pandas = "*"
 awkward = "*"
 uproot = "*"
+
+
 
 [tasks]
 lab = "jupyter lab"
