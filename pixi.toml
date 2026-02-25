@@ -8,20 +8,15 @@ platforms = ["osx-arm64", "osx-64", "linux-64"]
 [dependencies]
 python = ">=3.9,<3.12"
 
-servicex = "*"
-servicex-analysis-utils = "*"
-
+servicex = ">=3.3.0"
+servicex-analysis-utils = ">=1.2.1"
 jupyterlab = "*"
 notebook = "*"
 ipywidgets = "*"
-
-# common analysis helpers (recommended)
 numpy = "*"
-pandas = "*"
 awkward = "*"
 uproot = "*"
 
 [tasks]
 lab = "jupyter lab"
 notebook = "jupyter notebook"
-
